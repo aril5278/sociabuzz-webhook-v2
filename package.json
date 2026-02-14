@@ -1,0 +1,9 @@
+{
+  "name": "sociabuzz-webhook-v2",
+  "version": "1.0.0",
+  "description": "Sociabuzz to Roblox webhook integration",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
